@@ -1,3 +1,15 @@
+# Movies Booking
+
+A cinema booking website built with ASP.NET MVC 5, Entity Framework 6 and SQL Server.
+
+![What visitors, customers and admins can do, and how the site is layered](docs/images/overview.png)
+
+## Run it
+
+Open `Project.sln` in Visual Studio on Windows (.NET Framework 4.7.2), point the connection strings in `Project/Web.config` at your SQL Server, create the tables to match the classes in `Project/Models`, and press F5.
+
+## Project requirements
+
 You are to develop a website for managing the Movies booking at the Cinema (local host) using all the
 technologies taught during the lab sessions.
 
